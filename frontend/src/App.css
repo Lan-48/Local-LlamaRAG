@@ -1,0 +1,98 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  color: #666;
+  margin: 8px 0 24px;
+}
+
+.card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.hint {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0 0 12px;
+}
+
+.upload-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  background: #1d4ed8;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+button[type="submit"] {
+  margin-top: 10px;
+  padding: 10px 24px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.answer-box {
+  margin-top: 16px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.sources-box {
+  margin-top: 12px;
+}
+
+.sources-box ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  color: #555;
+}
+
+.success {
+  color: #16a34a;
+  margin-top: 10px;
+}
+
+.error {
+  color: #dc2626;
+  padding: 12px;
+  background: #fef2f2;
+  border-radius: 8px;
+}
